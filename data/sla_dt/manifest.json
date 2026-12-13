@@ -1,0 +1,82 @@
+{
+  "2012": {
+    "file": "noaa_sla_dt_2012.nc",
+    "bytes": 26106628,
+    "sha256": "ffb7909001094a72136dcb304d77475782f5b74bb55f0c8b617b7642b50ce0fe",
+    "shape": [
+      76,
+      98,
+      146
+    ]
+  },
+  "2013": {
+    "file": "noaa_sla_dt_2013.nc",
+    "bytes": 26106628,
+    "sha256": "44ce9280c104b778c5f5d71136604e5ea875a91cdcd5d0200158b9b93f961e47",
+    "shape": [
+      76,
+      98,
+      146
+    ]
+  },
+  "2014": {
+    "file": "noaa_sla_dt_2014.nc",
+    "bytes": 26106628,
+    "sha256": "34a0698cdb1a8c90a9ea22bec76987a5128acac21687ad07c21ab57790b77d21",
+    "shape": [
+      76,
+      98,
+      146
+    ]
+  },
+  "2015": {
+    "file": "noaa_sla_dt_2015.nc",
+    "bytes": 25763228,
+    "sha256": "d54f4b9c5f565c98e5d9590d5b24c09812b484f6d4f1edf6f10ca320b7899efd",
+    "shape": [
+      75,
+      98,
+      146
+    ]
+  },
+  "2016": {
+    "file": "noaa_sla_dt_2016.nc",
+    "bytes": 26106628,
+    "sha256": "a14234c6e2f621cd5cb4b9559729e18c5a747deea38b42e3b518a4ba1b90d8b2",
+    "shape": [
+      76,
+      98,
+      146
+    ]
+  },
+  "2017": {
+    "file": "noaa_sla_dt_2017.nc",
+    "bytes": 26106628,
+    "sha256": "b0e665df02b33a99d669d4ad29fe4c9b858083045da0e76ede54549b198f42f2",
+    "shape": [
+      76,
+      98,
+      146
+    ]
+  },
+  "2018": {
+    "file": "noaa_sla_dt_2018.nc",
+    "bytes": 26106628,
+    "sha256": "346043b6c1d538109302170f20aff06c980da746a675ee5aac4d35538847720f",
+    "shape": [
+      76,
+      98,
+      146
+    ]
+  },
+  "2019": {
+    "file": "noaa_sla_dt_2019.nc",
+    "bytes": 26106628,
+    "sha256": "55af25bf4203c8447d3e265fe1eaf0f517eeb50436da35e1dc4f2c409bc45de2",
+    "shape": [
+      76,
+      98,
+      146
+    ]
+  }
+}

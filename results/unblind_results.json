@@ -1,0 +1,1015 @@
+{
+  "freeze_commit": "273c46ff028f63c5945697d44b26c68675a99d19",
+  "elapsed_sec": 96.71,
+  "model_a": {
+    "target_2014": {
+      "year": 2014,
+      "n_total_tracks": 386,
+      "n_named_arc7_eddies": 3,
+      "named_arc7_eddies": [
+        {
+          "track_id": 6,
+          "polarity": "anticyclonic",
+          "n_obs": 74,
+          "start_day": -21.0,
+          "end_day": 129.0,
+          "lifetime_days": 150.0,
+          "max_amp_m": 0.4632,
+          "mean_radius_km": 174.75414075428117,
+          "min_dist_arc7_win_km": 5.51134055192651,
+          "in_post_crash_window": true,
+          "closest_lat": -27.017591609886544,
+          "closest_lon": 100.5740173324168,
+          "closest_day": 7.0
+        },
+        {
+          "track_id": 21,
+          "polarity": "cyclonic",
+          "n_obs": 74,
+          "start_day": -21.0,
+          "end_day": 129.0,
+          "lifetime_days": 150.0,
+          "max_amp_m": 0.2948,
+          "mean_radius_km": 79.63436283647785,
+          "min_dist_arc7_win_km": 132.92589121493623,
+          "in_post_crash_window": true,
+          "closest_lat": -29.75995169727749,
+          "closest_lon": 100.32080740005345,
+          "closest_day": 37.0
+        },
+        {
+          "track_id": 137,
+          "polarity": "anticyclonic",
+          "n_obs": 28,
+          "start_day": 19.0,
+          "end_day": 77.0,
+          "lifetime_days": 58.0,
+          "max_amp_m": 0.3311,
+          "mean_radius_km": 159.3016882252195,
+          "min_dist_arc7_win_km": 131.05510507489356,
+          "in_post_crash_window": true,
+          "closest_lat": -31.359075119526278,
+          "closest_lon": 95.56067280826662,
+          "closest_day": 19.0
+        }
+      ],
+      "T_A1_max_trapped_frac_60d": 0.984375,
+      "T_A2_max_median_res_days": 95.75,
+      "T_A2_best_lat": -39.0,
+      "T_A3_max_eddy_lifetime_days": 150.0,
+      "T_A4_max_eddy_amp_m": 0.4632,
+      "T_A5_max_eddy_core_frac_60d": 0.8083333333333333,
+      "T_A5_best_lat": -26.0,
+      "T_A6_max_median_res_150km_days": 59.0,
+      "T_A6_best_lat": -36.0,
+      "lagrangian_bins": [
+        {
+          "lat": -40.0,
+          "lon": 85.69075600373954,
+          "median_res_days": 21.5,
+          "median_res_150km_days": 17.0,
+          "p90_res_days": 107.35,
+          "median_first_exit_days": 22.0,
+          "trapped_frac_60d": 0.421875,
+          "eddy_core_frac_60d": 0.143359375,
+          "final_lon_median": 91.244604012282,
+          "final_lon_iqr": 4.225182439981964
+        },
+        {
+          "lat": -39.0,
+          "lon": 87.64200777692815,
+          "median_res_days": 95.75,
+          "median_res_150km_days": 33.5,
+          "p90_res_days": 120.0,
+          "median_first_exit_days": 75.5,
+          "trapped_frac_60d": 0.71875,
+          "eddy_core_frac_60d": 0.005989583333333333,
+          "final_lon_median": 85.31975162383037,
+          "final_lon_iqr": 1.3621472194087971
+        },
+        {
+          "lat": -38.0,
+          "lon": 89.36122031357331,
+          "median_res_days": 49.5,
+          "median_res_150km_days": 35.0,
+          "p90_res_days": 64.55000000000001,
+          "median_first_exit_days": 50.0,
+          "trapped_frac_60d": 0.1875,
+          "eddy_core_frac_60d": 0.03424479166666666,
+          "final_lon_median": 94.02468643520729,
+          "final_lon_iqr": 0.9743439026355105
+        },
+        {
+          "lat": -37.0,
+          "lon": 90.89718235662582,
+          "median_res_days": 48.25,
+          "median_res_150km_days": 16.0,
+          "p90_res_days": 71.80000000000001,
+          "median_first_exit_days": 44.75,
+          "trapped_frac_60d": 0.21875,
+          "eddy_core_frac_60d": 0.012630208333333334,
+          "final_lon_median": 94.50916070711095,
+          "final_lon_iqr": 6.911167215582807
+        },
+        {
+          "lat": -36.0,
+          "lon": 92.28330061361504,
+          "median_res_days": 90.0,
+          "median_res_150km_days": 59.0,
+          "p90_res_days": 120.0,
+          "median_first_exit_days": 88.0,
+          "trapped_frac_60d": 0.984375,
+          "eddy_core_frac_60d": 0.2234375,
+          "final_lon_median": 88.19587969406598,
+          "final_lon_iqr": 2.8083488792046722
+        },
+        {
+          "lat": -35.0,
+          "lon": 93.5436970461385,
+          "median_res_days": 49.0,
+          "median_res_150km_days": 33.75,
+          "p90_res_days": 84.2,
+          "median_first_exit_days": 49.5,
+          "trapped_frac_60d": 0.125,
+          "eddy_core_frac_60d": 0.14739583333333334,
+          "final_lon_median": 97.09288478506309,
+          "final_lon_iqr": 1.3234157130156774
+        },
+        {
+          "lat": -34.0,
+          "lon": 94.69649668467909,
+          "median_res_days": 32.75,
+          "median_res_150km_days": 14.0,
+          "p90_res_days": 56.0,
+          "median_first_exit_days": 32.25,
+          "trapped_frac_60d": 0.125,
+          "eddy_core_frac_60d": 0.07252604166666667,
+          "final_lon_median": 98.34780366971451,
+          "final_lon_iqr": 2.0192344202772006
+        },
+        {
+          "lat": -33.0,
+          "lon": 95.7557458549336,
+          "median_res_days": 40.5,
+          "median_res_150km_days": 32.0,
+          "p90_res_days": 62.0,
+          "median_first_exit_days": 41.0,
+          "trapped_frac_60d": 0.0625,
+          "eddy_core_frac_60d": 0.18841145833333334,
+          "final_lon_median": 98.64274357756815,
+          "final_lon_iqr": 9.194962425344741
+        },
+        {
+          "lat": -32.0,
+          "lon": 96.73260134175106,
+          "median_res_days": 36.5,
+          "median_res_150km_days": 21.25,
+          "p90_res_days": 78.60000000000001,
+          "median_first_exit_days": 37.0,
+          "trapped_frac_60d": 0.125,
+          "eddy_core_frac_60d": 0.11614583333333334,
+          "final_lon_median": 102.31383440941866,
+          "final_lon_iqr": 6.230078002650984
+        },
+        {
+          "lat": -31.0,
+          "lon": 97.63610404037782,
+          "median_res_days": 41.25,
+          "median_res_150km_days": 30.5,
+          "p90_res_days": 51.5,
+          "median_first_exit_days": 41.5,
+          "trapped_frac_60d": 0.03125,
+          "eddy_core_frac_60d": 0.223046875,
+          "final_lon_median": 104.63872753159578,
+          "final_lon_iqr": 2.9287929202044154
+        },
+        {
+          "lat": -30.0,
+          "lon": 98.47370248876783,
+          "median_res_days": 32.25,
+          "median_res_150km_days": 12.25,
+          "p90_res_days": 104.2,
+          "median_first_exit_days": 32.0,
+          "trapped_frac_60d": 0.4375,
+          "eddy_core_frac_60d": 0.34153645833333335,
+          "final_lon_median": 109.72239910736045,
+          "final_lon_iqr": 13.106068434402516
+        },
+        {
+          "lat": -29.0,
+          "lon": 99.2516189322348,
+          "median_res_days": 71.0,
+          "median_res_150km_days": 45.75,
+          "p90_res_days": 113.45000000000002,
+          "median_first_exit_days": 66.0,
+          "trapped_frac_60d": 0.625,
+          "eddy_core_frac_60d": 0.15104166666666666,
+          "final_lon_median": 102.27215207985917,
+          "final_lon_iqr": 5.92535735271359
+        },
+        {
+          "lat": -28.0,
+          "lon": 99.9751124601243,
+          "median_res_days": 28.5,
+          "median_res_150km_days": 5.5,
+          "p90_res_days": 48.2,
+          "median_first_exit_days": 8.0,
+          "trapped_frac_60d": 0.015625,
+          "eddy_core_frac_60d": 0.21536458333333333,
+          "final_lon_median": 102.49887822388554,
+          "final_lon_iqr": 5.6617575624837
+        },
+        {
+          "lat": -27.0,
+          "lon": 100.64867268420929,
+          "median_res_days": 53.5,
+          "median_res_150km_days": 27.0,
+          "p90_res_days": 60.2,
+          "median_first_exit_days": 35.75,
+          "trapped_frac_60d": 0.5625,
+          "eddy_core_frac_60d": 0.321875,
+          "final_lon_median": 95.73142614818272,
+          "final_lon_iqr": 0.984995661719509
+        },
+        {
+          "lat": -26.0,
+          "lon": 101.27616524033768,
+          "median_res_days": 45.5,
+          "median_res_150km_days": 20.25,
+          "p90_res_days": 50.85,
+          "median_first_exit_days": 44.75,
+          "trapped_frac_60d": 0.0,
+          "eddy_core_frac_60d": 0.8083333333333333,
+          "final_lon_median": 95.76174876853823,
+          "final_lon_iqr": 0.6546406183669689
+        },
+        {
+          "lat": -25.0,
+          "lon": 101.86094306601586,
+          "median_res_days": 24.75,
+          "median_res_150km_days": 14.5,
+          "p90_res_days": 38.0,
+          "median_first_exit_days": 20.0,
+          "trapped_frac_60d": 0.0,
+          "eddy_core_frac_60d": 0.11627604166666668,
+          "final_lon_median": 106.86125973561126,
+          "final_lon_iqr": 13.697651464824332
+        }
+      ]
+    },
+    "control_years_summary": {
+      "2012": {
+        "n_named_arc7_eddies": 5,
+        "T_A1_max_trapped_frac_60d": 1.0,
+        "T_A2_max_median_res_days": 120.0,
+        "T_A2_best_lat": -37.0,
+        "T_A3_max_eddy_lifetime_days": 150.0,
+        "T_A4_max_eddy_amp_m": 0.27690000000000003,
+        "T_A5_max_eddy_core_frac_60d": 0.5514322916666667,
+        "T_A5_best_lat": -27.0,
+        "T_A6_max_median_res_150km_days": 75.5,
+        "T_A6_best_lat": -34.0
+      },
+      "2013": {
+        "n_named_arc7_eddies": 4,
+        "T_A1_max_trapped_frac_60d": 1.0,
+        "T_A2_max_median_res_days": 120.0,
+        "T_A2_best_lat": -36.0,
+        "T_A3_max_eddy_lifetime_days": 150.0,
+        "T_A4_max_eddy_amp_m": 0.2696,
+        "T_A5_max_eddy_core_frac_60d": 0.9279947916666667,
+        "T_A5_best_lat": -27.0,
+        "T_A6_max_median_res_150km_days": 82.0,
+        "T_A6_best_lat": -40.0
+      },
+      "2015": {
+        "n_named_arc7_eddies": 4,
+        "T_A1_max_trapped_frac_60d": 0.96875,
+        "T_A2_max_median_res_days": 120.0,
+        "T_A2_best_lat": -37.0,
+        "T_A3_max_eddy_lifetime_days": 149.0,
+        "T_A4_max_eddy_amp_m": 0.2657,
+        "T_A5_max_eddy_core_frac_60d": 0.39765625,
+        "T_A5_best_lat": -26.0,
+        "T_A6_max_median_res_150km_days": 97.0,
+        "T_A6_best_lat": -37.0
+      },
+      "2016": {
+        "n_named_arc7_eddies": 3,
+        "T_A1_max_trapped_frac_60d": 1.0,
+        "T_A2_max_median_res_days": 117.5,
+        "T_A2_best_lat": -39.0,
+        "T_A3_max_eddy_lifetime_days": 148.0,
+        "T_A4_max_eddy_amp_m": 0.2821,
+        "T_A5_max_eddy_core_frac_60d": 0.3651041666666667,
+        "T_A5_best_lat": -33.0,
+        "T_A6_max_median_res_150km_days": 69.25,
+        "T_A6_best_lat": -39.0
+      },
+      "2017": {
+        "n_named_arc7_eddies": 8,
+        "T_A1_max_trapped_frac_60d": 0.9375,
+        "T_A2_max_median_res_days": 120.0,
+        "T_A2_best_lat": -38.0,
+        "T_A3_max_eddy_lifetime_days": 150.0,
+        "T_A4_max_eddy_amp_m": 0.4348,
+        "T_A5_max_eddy_core_frac_60d": 0.7829427083333333,
+        "T_A5_best_lat": -26.0,
+        "T_A6_max_median_res_150km_days": 73.0,
+        "T_A6_best_lat": -38.0
+      },
+      "2018": {
+        "n_named_arc7_eddies": 7,
+        "T_A1_max_trapped_frac_60d": 0.890625,
+        "T_A2_max_median_res_days": 120.0,
+        "T_A2_best_lat": -37.0,
+        "T_A3_max_eddy_lifetime_days": 150.0,
+        "T_A4_max_eddy_amp_m": 0.3889,
+        "T_A5_max_eddy_core_frac_60d": 0.28671875,
+        "T_A5_best_lat": -40.0,
+        "T_A6_max_median_res_150km_days": 86.5,
+        "T_A6_best_lat": -37.0
+      },
+      "2019": {
+        "n_named_arc7_eddies": 5,
+        "T_A1_max_trapped_frac_60d": 0.96875,
+        "T_A2_max_median_res_days": 120.0,
+        "T_A2_best_lat": -37.0,
+        "T_A3_max_eddy_lifetime_days": 150.0,
+        "T_A4_max_eddy_amp_m": 0.37870000000000004,
+        "T_A5_max_eddy_core_frac_60d": 0.6375,
+        "T_A5_best_lat": -33.0,
+        "T_A6_max_median_res_150km_days": 88.5,
+        "T_A6_best_lat": -34.0
+      }
+    },
+    "p_values_vs_7_control_years": {
+      "T_A1_p": 0.5,
+      "T_A2_p": 1.0,
+      "T_A3_p": 0.75,
+      "T_A4_p": 0.125,
+      "T_A5_p": 0.25,
+      "T_A6_p": 1.0,
+      "ctrl_T_A1_median": 0.96875,
+      "ctrl_T_A2_median": 120.0,
+      "ctrl_T_A3_median": 150.0,
+      "ctrl_T_A4_median": 0.2821,
+      "ctrl_T_A5_median": 0.5514322916666667,
+      "ctrl_T_A6_median": 82.0
+    },
+    "soda_2014_crosscheck": {
+      "n_soda_frames_mar_jun_2014": 4,
+      "frame_days_from_mar8": [
+        8.0,
+        39.0,
+        69.0,
+        100.0
+      ],
+      "max_ow_eddy_frac": 0.9166666666666666,
+      "max_ow_eddy_lat": -27.0,
+      "bins": [
+        {
+          "lat": -40.0,
+          "lon": 85.69075600373954,
+          "ow_eddy_frac": 0.3611111111111111,
+          "mean_vorticity_s1": -2.736017625720897e-07,
+          "mean_speed_m_s": 0.07770545921252948
+        },
+        {
+          "lat": -39.0,
+          "lon": 87.64200777692815,
+          "ow_eddy_frac": 0.1388888888888889,
+          "mean_vorticity_s1": 8.634213957619719e-08,
+          "mean_speed_m_s": 0.0552618891821339
+        },
+        {
+          "lat": -38.0,
+          "lon": 89.36122031357331,
+          "ow_eddy_frac": 0.0,
+          "mean_vorticity_s1": -3.485716061556379e-08,
+          "mean_speed_m_s": 0.03291337161197496
+        },
+        {
+          "lat": -37.0,
+          "lon": 90.89718235662582,
+          "ow_eddy_frac": 0.027777777777777776,
+          "mean_vorticity_s1": -5.388061597380785e-08,
+          "mean_speed_m_s": 0.03750044456637028
+        },
+        {
+          "lat": -36.0,
+          "lon": 92.28330061361504,
+          "ow_eddy_frac": 0.08333333333333333,
+          "mean_vorticity_s1": 6.438544354014196e-07,
+          "mean_speed_m_s": 0.037958929059856955
+        },
+        {
+          "lat": -35.0,
+          "lon": 93.5436970461385,
+          "ow_eddy_frac": 0.0,
+          "mean_vorticity_s1": 1.1274685068151205e-07,
+          "mean_speed_m_s": 0.0401392309150953
+        },
+        {
+          "lat": -34.0,
+          "lon": 94.69649668467909,
+          "ow_eddy_frac": 0.08333333333333333,
+          "mean_vorticity_s1": 1.1280446521831098e-07,
+          "mean_speed_m_s": 0.042919508301125196
+        },
+        {
+          "lat": -33.0,
+          "lon": 95.7557458549336,
+          "ow_eddy_frac": 0.19444444444444445,
+          "mean_vorticity_s1": 3.999673061029933e-07,
+          "mean_speed_m_s": 0.049106379096415964
+        },
+        {
+          "lat": -32.0,
+          "lon": 96.73260134175106,
+          "ow_eddy_frac": 0.1388888888888889,
+          "mean_vorticity_s1": 3.3298844798619707e-07,
+          "mean_speed_m_s": 0.06100332063776126
+        },
+        {
+          "lat": -31.0,
+          "lon": 97.63610404037782,
+          "ow_eddy_frac": 0.0,
+          "mean_vorticity_s1": -3.182084228095578e-07,
+          "mean_speed_m_s": 0.07118642266901117
+        },
+        {
+          "lat": -30.0,
+          "lon": 98.47370248876783,
+          "ow_eddy_frac": 0.19444444444444445,
+          "mean_vorticity_s1": -6.269610831180775e-07,
+          "mean_speed_m_s": 0.0854431994491552
+        },
+        {
+          "lat": -29.0,
+          "lon": 99.2516189322348,
+          "ow_eddy_frac": 0.19444444444444445,
+          "mean_vorticity_s1": -1.3136845247328086e-06,
+          "mean_speed_m_s": 0.0924475850132466
+        },
+        {
+          "lat": -28.0,
+          "lon": 99.9751124601243,
+          "ow_eddy_frac": 0.4444444444444444,
+          "mean_vorticity_s1": 4.167847249235058e-07,
+          "mean_speed_m_s": 0.2505836901010524
+        },
+        {
+          "lat": -27.0,
+          "lon": 100.64867268420929,
+          "ow_eddy_frac": 0.9166666666666666,
+          "mean_vorticity_s1": 3.6422663533652326e-06,
+          "mean_speed_m_s": 0.14593923422914892
+        },
+        {
+          "lat": -26.0,
+          "lon": 101.27616524033768,
+          "ow_eddy_frac": 0.4166666666666667,
+          "mean_vorticity_s1": 8.83459837693637e-07,
+          "mean_speed_m_s": 0.1777320546933187
+        },
+        {
+          "lat": -25.0,
+          "lon": 101.86094306601586,
+          "ow_eddy_frac": 0.05555555555555555,
+          "mean_vorticity_s1": -3.763346666911246e-07,
+          "mean_speed_m_s": 0.1216479020770825
+        }
+      ]
+    }
+  },
+  "model_b": {
+    "target_2014": {
+      "year": 2014,
+      "n_drifters": 16,
+      "n_loopers": 9,
+      "looper_frac": 0.5625,
+      "median_res_days": 43.0,
+      "p90_res_days": 58.75,
+      "mean_max_loops": 2.719381791535187,
+      "max_loops_observed": 9.899221412836638,
+      "drifters": [
+        {
+          "duration_days": 64.0,
+          "entry_lat": -32.94200134277344,
+          "entry_lon": 99.30999755859375,
+          "min_dist_arc7_km": 243.27422505211882,
+          "max_loops": 0.7799777711620345,
+          "loop_sense": "anticyclonic",
+          "spin_rad_day": 0.3955656944866082,
+          "tortuosity": 4.428827332817006,
+          "res_days_250km": 64.25,
+          "is_looper": false,
+          "undrogued": false,
+          "drifter_id": 629743918645396410,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 150.0,
+          "entry_lat": -25.1200008392334,
+          "entry_lon": 89.927001953125,
+          "min_dist_arc7_km": 346.01786224238924,
+          "max_loops": 2.818485285002705,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.24703606414366724,
+          "tortuosity": 3.2551885324593592,
+          "res_days_250km": 40.25,
+          "is_looper": true,
+          "undrogued": true,
+          "drifter_id": 958356597694575506,
+          "entry_day_from_mar8": 12.0
+        },
+        {
+          "duration_days": 131.0,
+          "entry_lat": -34.724998474121094,
+          "entry_lon": 85.18900299072266,
+          "min_dist_arc7_km": 145.57542181676382,
+          "max_loops": 0.0,
+          "loop_sense": "none",
+          "spin_rad_day": 0.08247293847567128,
+          "tortuosity": 1.0,
+          "res_days_250km": 47.5,
+          "is_looper": false,
+          "undrogued": true,
+          "drifter_id": 1340679240292798009,
+          "entry_day_from_mar8": 103.0
+        },
+        {
+          "duration_days": 148.0,
+          "entry_lat": -25.083999633789062,
+          "entry_lon": 86.09500122070312,
+          "min_dist_arc7_km": 424.32878338421733,
+          "max_loops": 5.122768494507396,
+          "loop_sense": "anticyclonic",
+          "spin_rad_day": 0.34711861153508694,
+          "tortuosity": 2.956598359026055,
+          "res_days_250km": 8.0,
+          "is_looper": true,
+          "undrogued": true,
+          "drifter_id": 1441455989225072319,
+          "entry_day_from_mar8": 86.0
+        },
+        {
+          "duration_days": 150.0,
+          "entry_lat": -30.198999404907227,
+          "entry_lon": 98.69300079345703,
+          "min_dist_arc7_km": 0.5288465042241404,
+          "max_loops": 0.8880557295295786,
+          "loop_sense": "anticyclonic",
+          "spin_rad_day": 0.3919094057264265,
+          "tortuosity": 7.354643176241346,
+          "res_days_250km": 49.75,
+          "is_looper": false,
+          "undrogued": false,
+          "drifter_id": 2665956969903915857,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 61.0,
+          "entry_lat": -29.475000381469727,
+          "entry_lon": 103.5009994506836,
+          "min_dist_arc7_km": 2.7851969427181853,
+          "max_loops": 0.7209397661167076,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.298506895829666,
+          "tortuosity": 3.930429247097701,
+          "res_days_250km": 20.5,
+          "is_looper": false,
+          "undrogued": true,
+          "drifter_id": 2936057691259646322,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 150.0,
+          "entry_lat": -32.41299819946289,
+          "entry_lon": 105.63600158691406,
+          "min_dist_arc7_km": 716.6462822260012,
+          "max_loops": 5.926093417003363,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.872105441485522,
+          "tortuosity": 3.4174536614256747,
+          "res_days_250km": 74.75,
+          "is_looper": true,
+          "undrogued": false,
+          "drifter_id": 7048220671283320850,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 24.0,
+          "entry_lat": -28.850000381469727,
+          "entry_lon": 107.7509994506836,
+          "min_dist_arc7_km": 638.8663064860351,
+          "max_loops": 1.734544985502443,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.4502753654922019,
+          "tortuosity": 5.607119258859453,
+          "res_days_250km": 24.25,
+          "is_looper": true,
+          "undrogued": true,
+          "drifter_id": 8196388580944082034,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 150.0,
+          "entry_lat": -29.224000930786133,
+          "entry_lon": 102.56199645996094,
+          "min_dist_arc7_km": 1.5500252656880122,
+          "max_loops": 9.899221412836638,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.8130968703196586,
+          "tortuosity": 2.600176611734002,
+          "res_days_250km": 48.25,
+          "is_looper": true,
+          "undrogued": true,
+          "drifter_id": 9415476820684516031,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 150.0,
+          "entry_lat": -25.280000686645508,
+          "entry_lon": 89.7979965209961,
+          "min_dist_arc7_km": 884.6756245284035,
+          "max_loops": 3.3883451944095566,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.5245235933215397,
+          "tortuosity": 2.9297702995461177,
+          "res_days_250km": 34.25,
+          "is_looper": true,
+          "undrogued": false,
+          "drifter_id": 12791279116159114348,
+          "entry_day_from_mar8": 24.0
+        },
+        {
+          "duration_days": 76.0,
+          "entry_lat": -27.356000900268555,
+          "entry_lon": 102.16999816894531,
+          "min_dist_arc7_km": 1.4575296910755602,
+          "max_loops": 0.0,
+          "loop_sense": "none",
+          "spin_rad_day": 0.17120147185339116,
+          "tortuosity": 1.0,
+          "res_days_250km": 45.75,
+          "is_looper": false,
+          "undrogued": false,
+          "drifter_id": 12971973794740792682,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 150.0,
+          "entry_lat": -25.02199935913086,
+          "entry_lon": 85.49199676513672,
+          "min_dist_arc7_km": 769.8884034638372,
+          "max_loops": 1.3833057686711232,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.2591951711716495,
+          "tortuosity": 5.758845442234466,
+          "res_days_250km": 39.0,
+          "is_looper": false,
+          "undrogued": false,
+          "drifter_id": 13855693057287493162,
+          "entry_day_from_mar8": 36.0
+        },
+        {
+          "duration_days": 130.0,
+          "entry_lat": -28.40399932861328,
+          "entry_lon": 107.7490005493164,
+          "min_dist_arc7_km": 368.94685055667134,
+          "max_loops": 3.109360455469761,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.2661563688462541,
+          "tortuosity": 9.517225460581772,
+          "res_days_250km": 50.75,
+          "is_looper": true,
+          "undrogued": true,
+          "drifter_id": 13902870001540258515,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 141.0,
+          "entry_lat": -31.749000549316406,
+          "entry_lon": 105.87200164794922,
+          "min_dist_arc7_km": 302.01861862425136,
+          "max_loops": 4.694339360326329,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.444442378385292,
+          "tortuosity": 7.201558902984528,
+          "res_days_250km": 53.25,
+          "is_looper": true,
+          "undrogued": false,
+          "drifter_id": 16075784758246731307,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 77.0,
+          "entry_lat": -25.451000213623047,
+          "entry_lon": 107.91799926757812,
+          "min_dist_arc7_km": 111.4789448558193,
+          "max_loops": 1.3441515773425423,
+          "loop_sense": "anticyclonic",
+          "spin_rad_day": 0.46988878459597594,
+          "tortuosity": 2.6235718088288564,
+          "res_days_250km": 10.25,
+          "is_looper": false,
+          "undrogued": true,
+          "drifter_id": 16131520164932834075,
+          "entry_day_from_mar8": 84.0
+        },
+        {
+          "duration_days": 150.0,
+          "entry_lat": -33.29199981689453,
+          "entry_lon": 107.83200073242188,
+          "min_dist_arc7_km": 836.2390749328824,
+          "max_loops": 1.700519446682811,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.4844241242575391,
+          "tortuosity": 5.815172004523126,
+          "res_days_250km": 18.5,
+          "is_looper": true,
+          "undrogued": false,
+          "drifter_id": 18158008565027048108,
+          "entry_day_from_mar8": 20.0
+        }
+      ]
+    },
+    "target_2014_within_150km_arc7": {
+      "n_drifters": 6,
+      "n_loopers": 1,
+      "looper_frac": 0.16666666666666666,
+      "median_res_days": 46.625,
+      "drifters": [
+        {
+          "duration_days": 131.0,
+          "entry_lat": -34.724998474121094,
+          "entry_lon": 85.18900299072266,
+          "min_dist_arc7_km": 145.57542181676382,
+          "max_loops": 0.0,
+          "loop_sense": "none",
+          "spin_rad_day": 0.08247293847567128,
+          "tortuosity": 1.0,
+          "res_days_250km": 47.5,
+          "is_looper": false,
+          "undrogued": true,
+          "drifter_id": 1340679240292798009,
+          "entry_day_from_mar8": 103.0
+        },
+        {
+          "duration_days": 150.0,
+          "entry_lat": -30.198999404907227,
+          "entry_lon": 98.69300079345703,
+          "min_dist_arc7_km": 0.5288465042241404,
+          "max_loops": 0.8880557295295786,
+          "loop_sense": "anticyclonic",
+          "spin_rad_day": 0.3919094057264265,
+          "tortuosity": 7.354643176241346,
+          "res_days_250km": 49.75,
+          "is_looper": false,
+          "undrogued": false,
+          "drifter_id": 2665956969903915857,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 61.0,
+          "entry_lat": -29.475000381469727,
+          "entry_lon": 103.5009994506836,
+          "min_dist_arc7_km": 2.7851969427181853,
+          "max_loops": 0.7209397661167076,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.298506895829666,
+          "tortuosity": 3.930429247097701,
+          "res_days_250km": 20.5,
+          "is_looper": false,
+          "undrogued": true,
+          "drifter_id": 2936057691259646322,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 150.0,
+          "entry_lat": -29.224000930786133,
+          "entry_lon": 102.56199645996094,
+          "min_dist_arc7_km": 1.5500252656880122,
+          "max_loops": 9.899221412836638,
+          "loop_sense": "cyclonic",
+          "spin_rad_day": -0.8130968703196586,
+          "tortuosity": 2.600176611734002,
+          "res_days_250km": 48.25,
+          "is_looper": true,
+          "undrogued": true,
+          "drifter_id": 9415476820684516031,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 76.0,
+          "entry_lat": -27.356000900268555,
+          "entry_lon": 102.16999816894531,
+          "min_dist_arc7_km": 1.4575296910755602,
+          "max_loops": 0.0,
+          "loop_sense": "none",
+          "spin_rad_day": 0.17120147185339116,
+          "tortuosity": 1.0,
+          "res_days_250km": 45.75,
+          "is_looper": false,
+          "undrogued": false,
+          "drifter_id": 12971973794740792682,
+          "entry_day_from_mar8": -7.0
+        },
+        {
+          "duration_days": 77.0,
+          "entry_lat": -25.451000213623047,
+          "entry_lon": 107.91799926757812,
+          "min_dist_arc7_km": 111.4789448558193,
+          "max_loops": 1.3441515773425423,
+          "loop_sense": "anticyclonic",
+          "spin_rad_day": 0.46988878459597594,
+          "tortuosity": 2.6235718088288564,
+          "res_days_250km": 10.25,
+          "is_looper": false,
+          "undrogued": true,
+          "drifter_id": 16131520164932834075,
+          "entry_day_from_mar8": 84.0
+        }
+      ]
+    },
+    "target_2014_drogue_split": {
+      "undrogued_n": 8,
+      "undrogued_loopers": 5,
+      "undrogued_median_res_days": 32.25,
+      "drogued_n": 8,
+      "drogued_loopers": 4,
+      "drogued_median_res_days": 47.75
+    },
+    "pooled_control_19yrs": {
+      "n_drifters": 559,
+      "n_loopers": 275,
+      "looper_frac": 0.4919499105545617,
+      "median_res_days": 37.25,
+      "p90_res_days": 104.55
+    },
+    "tests_2014_vs_control": {
+      "fisher_looper_p_greater": 0.381180147124023,
+      "mannwhitney_res_u": 4095.0,
+      "mannwhitney_res_p_greater": 0.7177431849989124,
+      "annual_looper_frac_p": 0.35,
+      "annual_median_res_p": 0.35
+    }
+  },
+  "model_c": {
+    "historical_kernels": {
+      "25S-30S": {
+        "band": "25S-30S",
+        "lat_min": -30.0,
+        "lat_max": -25.0,
+        "n_drifters": 36,
+        "median_days": 480.5,
+        "iqr_days": 220.25,
+        "lognorm_mu": 6.12567795999992,
+        "lognorm_sigma": 0.42392339555741354,
+        "ks_stat": 0.12668776109634816,
+        "ks_p": 0.5668984261178109
+      },
+      "30S-35S": {
+        "band": "30S-35S",
+        "lat_min": -35.0,
+        "lat_max": -30.0,
+        "n_drifters": 30,
+        "median_days": 575.5,
+        "iqr_days": 378.25,
+        "lognorm_mu": 6.292398925150837,
+        "lognorm_sigma": 0.44221505527096777,
+        "ks_stat": 0.10119892056996893,
+        "ks_p": 0.8881977563333389
+      },
+      "35S-40S": {
+        "band": "35S-40S",
+        "lat_min": -40.0,
+        "lat_max": -35.0,
+        "n_drifters": 86,
+        "median_days": 541.0,
+        "iqr_days": 148.75,
+        "lognorm_mu": 6.300056248120671,
+        "lognorm_sigma": 0.28733217099370145,
+        "ks_stat": 0.08654473866765178,
+        "ks_p": 0.5121630298793599
+      }
+    },
+    "primary_N7_real_mh370": {
+      "n_obs": 7,
+      "obs_median_days": 744.0,
+      "obs_iqr_days": 83.5,
+      "log_Z_M0_untrapped": -46.391975002239846,
+      "log_Z_M1_eddy_mix": -45.87702780507637,
+      "log_Z_M2_pure_trap": -45.59119437026675,
+      "ln_BF_10": 0.5149471971634796,
+      "ln_BF_20": 0.8007806319730975,
+      "post_M1_band_probs": {
+        "25S-30S": 0.100811568988346,
+        "30S-35S": 0.15741898368999596,
+        "35S-40S": 0.7417694473216585
+      },
+      "post_M0_band_probs": {
+        "25S-30S": 0.056880903842848024,
+        "30S-35S": 0.16629891679171452,
+        "35S-40S": 0.7768201793654375
+      },
+      "post_M1_mean_f_trap": 0.6624737592775964,
+      "post_M1_mean_tau_trap_days": 104.39728590387693,
+      "post_M1_mean_beach_days": 72.94339289325623,
+      "max_ll_M0": -44.94031781739747,
+      "max_ll_M1": -44.397374065329785
+    },
+    "secondary_N9_with_madagascar": {
+      "n_obs": 9,
+      "obs_median_days": 753.0,
+      "obs_iqr_days": 100.0,
+      "log_Z_M0_untrapped": -60.1037202149508,
+      "log_Z_M1_eddy_mix": -59.250362980176625,
+      "log_Z_M2_pure_trap": -58.80385719937451,
+      "ln_BF_10": 0.8533572347741725,
+      "ln_BF_20": 1.2998630155762854,
+      "post_M1_band_probs": {
+        "25S-30S": 0.06244826102975195,
+        "30S-35S": 0.12193769174538846,
+        "35S-40S": 0.8156140472248595
+      },
+      "post_M0_band_probs": {
+        "25S-30S": 0.029149657580645597,
+        "30S-35S": 0.13612770982385786,
+        "35S-40S": 0.8347226325954966
+      },
+      "post_M1_mean_f_trap": 0.700433023555293,
+      "post_M1_mean_tau_trap_days": 107.66428400826453,
+      "post_M1_mean_beach_days": 78.44471167453231,
+      "max_ll_M0": -58.324152466017,
+      "max_ll_M1": -57.38470644665275
+    },
+    "per_band_fixed_lat_N7": {
+      "25S-30S": {
+        "n_obs": 7,
+        "obs_median_days": 744.0,
+        "obs_iqr_days": 83.5,
+        "log_Z_M0_untrapped": -48.16015831683971,
+        "log_Z_M1_eddy_mix": -47.07291767462912,
+        "log_Z_M2_pure_trap": -46.54586024460677,
+        "ln_BF_10": 1.0872406422105954,
+        "ln_BF_20": 1.6142980722329412,
+        "post_M1_band_probs": {
+          "25S-30S": 0.9999999999999998
+        },
+        "post_M0_band_probs": {
+          "25S-30S": 1.0
+        },
+        "post_M1_mean_f_trap": 0.7211686008395792,
+        "post_M1_mean_tau_trap_days": 117.44491981896067,
+        "post_M1_mean_beach_days": 81.86089939269814,
+        "max_ll_M0": -47.26454863565137,
+        "max_ll_M1": -45.983128876755025
+      },
+      "30S-35S": {
+        "n_obs": 7,
+        "obs_median_days": 744.0,
+        "obs_iqr_days": 83.5,
+        "log_Z_M0_untrapped": -47.0873311199558,
+        "log_Z_M1_eddy_mix": -46.62725985873812,
+        "log_Z_M2_pure_trap": -46.36720002501177,
+        "ln_BF_10": 0.46007126121767783,
+        "ln_BF_20": 0.7201310949440298,
+        "post_M1_band_probs": {
+          "30S-35S": 0.9999999999999999
+        },
+        "post_M0_band_probs": {
+          "30S-35S": 0.9999999999999999
+        },
+        "post_M1_mean_f_trap": 0.656237004448498,
+        "post_M1_mean_tau_trap_days": 106.31535743446659,
+        "post_M1_mean_beach_days": 72.14929030188476,
+        "max_ll_M0": -46.56594270392157,
+        "max_ll_M1": -46.04245209422975
+      },
+      "35S-40S": {
+        "n_obs": 7,
+        "obs_median_days": 744.0,
+        "obs_iqr_days": 83.5,
+        "log_Z_M0_untrapped": -45.54590909835825,
+        "log_Z_M1_eddy_mix": -45.07713231840119,
+        "log_Z_M2_pure_trap": -44.82348784820913,
+        "ln_BF_10": 0.4687767799570608,
+        "ln_BF_20": 0.7224212501491181,
+        "post_M1_band_probs": {
+          "35S-40S": 1.0
+        },
+        "post_M0_band_probs": {
+          "35S-40S": 1.0
+        },
+        "post_M1_mean_f_trap": 0.6558202964253774,
+        "post_M1_mean_tau_trap_days": 102.21696785034297,
+        "post_M1_mean_beach_days": 71.89996760580618,
+        "max_ll_M0": -44.94031781739747,
+        "max_ll_M1": -44.397374065329785
+      }
+    }
+  }
+}
