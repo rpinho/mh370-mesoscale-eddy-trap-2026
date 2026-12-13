@@ -1,5 +1,6 @@
 # MH370 7th-Arc Mesoscale Eddy Trapping Audit (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25165245.svg)](https://doi.org/10.5281/zenodo.25165245)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 > **AI-Assistance & Peer-Review Disclosure:** Directed by Ricardo Pinho (`ORCID: 0009-0006-2744-2599`); analysis, code, and independent blind `CLEAN_ROOM` refereeing (R1) were performed by AI agents; all headline numbers were reproduced bit-for-bit from a fresh clone (`7/7` pytest passing). **Not externally peer-reviewed.**
@@ -69,6 +70,10 @@ python -m src.run_unblind --unblind
 ```
 
 ## Citation
+
+If you use this code, data provenance, or analysis, please cite:
+
+> Pinho, R. (2026). *Pre-Registered Test of 2014 Southern Indian Ocean Mesoscale Eddy Trapping Along the MH370 7th Arc (Altimetry, SODA, NOAA GDP Drifters, and Bayesian WIO Arrival Spread)* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25165245 (Concept DOI: `10.5281/zenodo.25165244`)
 
 See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
